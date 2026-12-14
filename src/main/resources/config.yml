@@ -1,0 +1,4 @@
+# true  = carved pumpkins still hide you from the locator bar (vanilla behaviour)
+# false = carved pumpkins no longer hide you either
+# Restart the server after changing this.
+carved-pumpkin-hides: true

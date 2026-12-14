@@ -1,0 +1,6 @@
+name: AntiHeadLocaterBarHide
+version: '${project.version}'
+main: dev.n23.antiheadlocater.AntiHeadLocaterBarHide
+api-version: '1.21.11'
+description: Stops heads from hiding players on the locator bar. Invisibility still hides.
+author: n23dev-lol
